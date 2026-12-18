@@ -1,8 +1,8 @@
-FROM alpine:3.24.3
+FROM alpine:3.25.1
 
 LABEL \
     maintainer="github@compuix.com" \
-    version="2026.10.22" \
+    version="2026.12.17" \
     description="tt-rss: web-based news feed aggregator."
 
 RUN set -xe \
